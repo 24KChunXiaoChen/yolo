@@ -1,0 +1,159 @@
+{
+  "app_settings": {
+    "ui_settings": {
+      "window_width": 1400,
+      "window_height": 900,
+      "theme": "default",
+      "language": "zh_CN",
+      "auto_save_interval": 300,
+      "recent_projects_limit": 10
+    },
+    "shortcuts": {
+      "next_image": "Right",
+      "prev_image": "Left",
+      "save_annotation": "Control-s",
+      "delete_annotation": "Delete",
+      "zoom_in": "Control-plus",
+      "zoom_out": "Control-minus",
+      "fit_to_window": "Control-0",
+      "actual_size": "Control-1",
+      "new_project": "Control-n",
+      "open_project": "Control-o",
+      "export_annotations": "Control-e"
+    },
+    "annotation_settings": {
+      "default_line_width": 2,
+      "show_confidence": true,
+      "show_class_names": true,
+      "auto_next_image": false,
+      "confirm_delete": true
+    },
+    "ai_settings": {
+      "onnx_model_path": "models/yolo11n.onnx",
+      "confidence_threshold": 0.8,
+      "nms_threshold": 0.5,
+      "input_size": [
+        640,
+        640
+      ],
+      "llm_api_url": "https://api.openai.com/v1/chat/completions",
+      "llm_api_key": "",
+      "llm_model": "gpt-4-vision-preview",
+      "llm_max_tokens": 1000,
+      "llm_temperature": 0.1
+    },
+    "yolo_settings": {
+      "model_path": "",
+      "conf_threshold": 0.5,
+      "nms_threshold": 0.4,
+      "auto_save": true,
+      "show_confidence": true
+    },
+    "export_settings": {
+      "default_format": "yolo",
+      "include_images": false,
+      "create_backup": true,
+      "validate_annotations": true
+    },
+    "logging": {
+      "level": "INFO",
+      "max_file_size": "10MB",
+      "backup_count": 5,
+      "log_to_console": true,
+      "log_to_file": true
+    }
+  },
+  "project_model_config": {
+    "models": {
+      "default_model": null,
+      "available_models": {}
+    },
+    "project_settings": {
+      "selected_model": null,
+      "auto_copy_model": true,
+      "model_storage_path": "models",
+      "class_filter_enabled": true,
+      "only_project_classes": true,
+      "project_classes": []
+    }
+  },
+  "project_template": {
+    "project_info": {
+      "name": "新建项目",
+      "description": "YOLO图像标注项目",
+      "created_at": "",
+      "updated_at": "",
+      "version": "1.0.0",
+      "author": ""
+    },
+    "paths": {
+      "images_dir": "images",
+      "annotations_dir": "annotations",
+      "exports_dir": "exports",
+      "backups_dir": "backups",
+      "models_dir": "models"
+    },
+    "classes": [
+      {
+        "id": 0,
+        "name": "fire",
+        "color": "#FF4444",
+        "shortcut": "F",
+        "enabled": true
+      },
+      {
+        "id": 1,
+        "name": "smoke",
+        "color": "#888888",
+        "shortcut": "S",
+        "enabled": true
+      }
+    ],
+    "model_config": {
+      "selected_model": "fire_smoke_detector",
+      "auto_copy_model": true,
+      "model_storage_path": "models",
+      "class_filter_enabled": true,
+      "only_project_classes": true
+    },
+    "annotation_settings": {
+      "format": "yolo",
+      "normalize_coordinates": true,
+      "include_difficult": false,
+      "min_box_size": 10,
+      "max_box_size": null
+    },
+    "export_settings": {
+      "formats": [
+        "yolo",
+        "coco",
+        "voc"
+      ],
+      "include_images": false,
+      "split_ratio": {
+        "train": 0.8,
+        "val": 0.1,
+        "test": 0.1
+      }
+    },
+    "statistics": {
+      "total_images": 0,
+      "annotated_images": 0,
+      "total_annotations": 0,
+      "class_distribution": {}
+    }
+  },
+  "models": {
+    "tt": {
+      "name": "tt",
+      "model_path": "C:/Users/Administrator/Desktop/炉渣/1.使用自标注5000+街道负样本500的yolo11x，那一轮效果最好的0.394/yolo11x_0.394.pt",
+      "model_classes": [
+        {
+          "id": 0,
+          "name": "tt",
+          "color": "#5d52b9"
+        }
+      ]
+    }
+  }
+}
